@@ -1,0 +1,14 @@
+{
+  "name": "conservatory-conversions",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./assets/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "@fontsource/saira-condensed": "^5.0.0",
+    "@fontsource-variable/libre-franklin": "^5.0.0",
+    "sharp": "^0.33.5"
+  }
+}
